@@ -725,6 +725,18 @@
       ]
     },
     {
+      id: 'actions', name: 'Actions', icon: '🏃', accent: 'sun',
+      sentence: { zhPrefix:'我会', zhPrefixPinyin:'Wǒ huì', zhSuffix:'。', enPrefix:'I can ', enSuffix:'.' },
+      words: [
+        { en:'Walk', enSentence:'walk', hanzi:'走', pinyin:'zǒu', emoji:'🚶' },
+        { en:'Run', enSentence:'run', hanzi:'跑', pinyin:'pǎo', emoji:'🏃' },
+        { en:'Jump', enSentence:'jump', hanzi:'跳', pinyin:'tiào', emoji:'🦘' },
+        { en:'Crawl', enSentence:'crawl', hanzi:'爬', pinyin:'pá', emoji:'👶' },
+        { en:'Fly', enSentence:'fly', hanzi:'飞', pinyin:'fēi', emoji:'🕊️' },
+        { en:'Swim', enSentence:'swim', hanzi:'游', pinyin:'yóu', emoji:'🐟' }
+      ]
+    },
+    {
       id: 'family', name: 'Family', icon: '👪', accent: 'purple',
       sentence: { zhPrefix:'这是我的', zhPrefixPinyin:'Zhè shì wǒ de', zhSuffix:'。', enPrefix:'This is my ', enSuffix:'.' },
       words: [
@@ -2194,6 +2206,13 @@
     { id:'can-bike', group:'Can you do it?', emoji:'🚴', hanzi:'你会骑自行车吗？', pinyin:'Nǐ huì qí zìxíngchē ma?', en:'Can you ride a bike?', parts:['你','会','骑自行车','吗','？'] },
     { id:'can-yes',  group:'Can you do it?', emoji:'✅', hanzi:'我会。', pinyin:'Wǒ huì.', en:'I can.', parts:['我','会','。'] },
     { id:'can-no',   group:'Can you do it?', emoji:'🙅', hanzi:'我不会。', pinyin:'Wǒ bú huì.', en:'I cannot.', parts:['我','不','会','。'] },
+    { id:'dog-run',  group:'Who can do what?', emoji:'🐶', hanzi:'小狗会跑。', pinyin:'Xiǎogǒu huì pǎo.', en:'The little dog can run.', parts:['小狗','会','跑','。'] },
+    { id:'rab-jump', group:'Who can do what?', emoji:'🐰', hanzi:'兔子会跳。', pinyin:'Tùzi huì tiào.', en:'The rabbit can jump.', parts:['兔子','会','跳','。'] },
+    { id:'tur-crawl',group:'Who can do what?', emoji:'🐢', hanzi:'乌龟会爬。', pinyin:'Wūguī huì pá.', en:'The turtle can crawl.', parts:['乌龟','会','爬','。'] },
+    { id:'bird-fly', group:'Who can do what?', emoji:'🐦', hanzi:'小鸟会飞。', pinyin:'Xiǎoniǎo huì fēi.', en:'The little bird can fly.', parts:['小鸟','会','飞','。'] },
+    { id:'fish-swim',group:'Who can do what?', emoji:'🐠', hanzi:'小鱼会游。', pinyin:'Xiǎoyú huì yóu.', en:'The little fish can swim.', parts:['小鱼','会','游','。'] },
+    { id:'sd-ready', group:'From the story “Sports Day”', emoji:'🏁', hanzi:'预备！', pinyin:'Yùbèi!', en:'Ready!', parts:['预备','！'] },
+    { id:'sd-stop',  group:'From the story “Sports Day”', emoji:'🛑', hanzi:'停！', pinyin:'Tíng!', en:'Stop!', parts:['停','！'] },
     { id:'david-no',  group:'From the story “No, David!”', emoji:'🙅', hanzi:'大卫，不可以！', pinyin:'Dàwèi, bù kěyǐ!',  en:'No, David!',            parts:['大卫','，','不','可以','！'] },
     { id:'david-back',group:'From the story “No, David!”', emoji:'🏃', hanzi:'大卫，快回来！', pinyin:'Dàwèi, kuài huílái!', en:'David, come back!',  parts:['大卫','，','快','回来','！'] },
     { id:'quiet',     group:'From the story “No, David!”', emoji:'🤫', hanzi:'不要吵！',     pinyin:'Bú yào chǎo!',       en:'Do not be noisy!',       parts:['不要','吵','！'] },
@@ -2209,8 +2228,8 @@
   }
   function foodSentences(){
     var out = [];
-    var groupLabel = { drinks:'I like to drink · ', body:'I have · ', pets:'At my home · ', sports:'I like · ' };
-    ['fruits','vegetables','food','drinks','body','pets','sports'].forEach(function(sid){
+    var groupLabel = { drinks:'I like to drink · ', body:'I have · ', pets:'At my home · ', sports:'I like · ', actions:'I can · ' };
+    ['fruits','vegetables','food','drinks','body','pets','sports','actions'].forEach(function(sid){
       var s = findSubject(sid); if (!s) return;
       s.words.forEach(function(w){
         var pre = s.sentence.zhPrefix, suf = s.sentence.zhSuffix;
