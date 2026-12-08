@@ -737,6 +737,16 @@
       ]
     },
     {
+      id: 'hobbies', name: 'Hobbies', icon: '🎨', accent: 'teal',
+      sentence: { zhPrefix:'我喜欢', zhPrefixPinyin:'Wǒ xǐhuan', zhSuffix:'。', enPrefix:'I like ', enSuffix:'.' },
+      words: [
+        { en:'Drawing', enSentence:'drawing', hanzi:'画画', pinyin:'huàhuà', emoji:'🎨' },
+        { en:'Reading', enSentence:'reading a book', hanzi:'看书', pinyin:'kànshū', emoji:'📖' },
+        { en:'Watching TV', enSentence:'watching TV', hanzi:'看电视', pinyin:'kàn diànshì', emoji:'📺' },
+        { en:'Playing with toys', enSentence:'playing toys', hanzi:'玩玩具', pinyin:'wán wánjù', emoji:'🧸' }
+      ]
+    },
+    {
       id: 'family', name: 'Family', icon: '👪', accent: 'purple',
       sentence: { zhPrefix:'这是我的', zhPrefixPinyin:'Zhè shì wǒ de', zhSuffix:'。', enPrefix:'This is my ', enSuffix:'.' },
       words: [
@@ -2213,6 +2223,12 @@
     { id:'fish-swim',group:'Who can do what?', emoji:'🐠', hanzi:'小鱼会游。', pinyin:'Xiǎoyú huì yóu.', en:'The little fish can swim.', parts:['小鱼','会','游','。'] },
     { id:'sd-ready', group:'From the story “Sports Day”', emoji:'🏁', hanzi:'预备！', pinyin:'Yùbèi!', en:'Ready!', parts:['预备','！'] },
     { id:'sd-stop',  group:'From the story “Sports Day”', emoji:'🛑', hanzi:'停！', pinyin:'Tíng!', en:'Stop!', parts:['停','！'] },
+    { id:'hob-q',    group:'Hobbies', emoji:'🎨', hanzi:'你喜欢做什么？', pinyin:'Nǐ xǐhuan zuò shénme?', en:'What do you like to do?', parts:['你','喜欢','做','什么','？'] },
+    { id:'doing-bro', group:'What are they doing?', emoji:'👦', hanzi:'哥哥在做什么？', pinyin:'Gēge zài zuò shénme?', en:'What is older brother doing?', parts:['哥哥','在','做','什么','？'] },
+    { id:'doing-sis', group:'What are they doing?', emoji:'👧', hanzi:'姐姐在做什么？', pinyin:'Jiějie zài zuò shénme?', en:'What is older sister doing?', parts:['姐姐','在','做','什么','？'] },
+    { id:'doing-lbro',group:'What are they doing?', emoji:'🧒', hanzi:'弟弟在做什么？', pinyin:'Dìdi zài zuò shénme?', en:'What is younger brother doing?', parts:['弟弟','在','做','什么','？'] },
+    { id:'doing-lsis',group:'What are they doing?', emoji:'👶', hanzi:'妹妹在做什么？', pinyin:'Mèimei zài zuò shénme?', en:'What is younger sister doing?', parts:['妹妹','在','做','什么','？'] },
+    { id:'doing-he',  group:'What are they doing?', emoji:'🤔', hanzi:'他在做什么？', pinyin:'Tā zài zuò shénme?', en:'What is he doing?', parts:['他','在','做','什么','？'] },
     { id:'david-no',  group:'From the story “No, David!”', emoji:'🙅', hanzi:'大卫，不可以！', pinyin:'Dàwèi, bù kěyǐ!',  en:'No, David!',            parts:['大卫','，','不','可以','！'] },
     { id:'david-back',group:'From the story “No, David!”', emoji:'🏃', hanzi:'大卫，快回来！', pinyin:'Dàwèi, kuài huílái!', en:'David, come back!',  parts:['大卫','，','快','回来','！'] },
     { id:'quiet',     group:'From the story “No, David!”', emoji:'🤫', hanzi:'不要吵！',     pinyin:'Bú yào chǎo!',       en:'Do not be noisy!',       parts:['不要','吵','！'] },
@@ -2229,7 +2245,7 @@
   function foodSentences(){
     var out = [];
     var groupLabel = { drinks:'I like to drink · ', body:'I have · ', pets:'At my home · ', sports:'I like · ', actions:'I can · ' };
-    ['fruits','vegetables','food','drinks','body','pets','sports','actions'].forEach(function(sid){
+    ['fruits','vegetables','food','drinks','body','pets','sports','actions','hobbies'].forEach(function(sid){
       var s = findSubject(sid); if (!s) return;
       s.words.forEach(function(w){
         var pre = s.sentence.zhPrefix, suf = s.sentence.zhSuffix;
