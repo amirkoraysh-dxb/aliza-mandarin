@@ -743,7 +743,11 @@
         { en:'Drawing', enSentence:'drawing', hanzi:'画画', pinyin:'huàhuà', emoji:'🎨' },
         { en:'Reading', enSentence:'reading a book', hanzi:'看书', pinyin:'kànshū', emoji:'📖' },
         { en:'Watching TV', enSentence:'watching TV', hanzi:'看电视', pinyin:'kàn diànshì', emoji:'📺' },
-        { en:'Playing with toys', enSentence:'playing toys', hanzi:'玩玩具', pinyin:'wán wánjù', emoji:'🧸' }
+        { en:'Playing with toys', enSentence:'playing toys', hanzi:'玩玩具', pinyin:'wán wánjù', emoji:'🧸' },
+        { en:'Singing', enSentence:'singing', hanzi:'唱歌', pinyin:'chànggē', emoji:'🎤' },
+        { en:'Dancing', enSentence:'dancing', hanzi:'跳舞', pinyin:'tiàowǔ', emoji:'💃' },
+        { en:'Listening to music', enSentence:'listening to music', hanzi:'听音乐', pinyin:'tīng yīnyuè', emoji:'🎧' },
+        { en:'Playing games', enSentence:'playing games', hanzi:'玩游戏', pinyin:'wán yóuxì', emoji:'🎮' }
       ]
     },
     {
@@ -812,6 +816,17 @@
         { hanzi:'你买什么？你买什么？买黄瓜，买黄瓜！', pinyin:'Nǐ mǎi shénme? Nǐ mǎi shénme? Mǎi huángguā, mǎi huángguā!', en:'What are you buying? What are you buying? Buying cucumber, buying cucumber!' },
         { hanzi:'你买什么？你买什么？买西红柿，买西红柿！', pinyin:'Nǐ mǎi shénme? Nǐ mǎi shénme? Mǎi xīhóngshì, mǎi xīhóngshì!', en:'What are you buying? What are you buying? Buying tomato, buying tomato!' },
         { hanzi:'你买什么？你买什么？买辣椒，买辣椒！', pinyin:'Nǐ mǎi shénme? Nǐ mǎi shénme? Mǎi làjiāo, mǎi làjiāo!', en:'What are you buying? What are you buying? Buying chili, buying chili!' }
+      ]
+    },
+    {
+      id: 'hobby-song', title:'I Like to Sing!', titleHanzi:'我喜欢唱歌', icon:'🎤', accent:'teal',
+      lines: [
+        { hanzi:'我喜欢唱歌，啦啦啦！', pinyin:'Wǒ xǐhuan chànggē, lā lā lā!', en:'I like singing, la la la!' },
+        { hanzi:'我喜欢跳舞，跳呀跳！', pinyin:'Wǒ xǐhuan tiàowǔ, tiào ya tiào!', en:'I like dancing, hop and hop!' },
+        { hanzi:'我喜欢画画，画小猫！', pinyin:'Wǒ xǐhuan huàhuà, huà xiǎomāo!', en:'I like drawing, I draw a kitten!' },
+        { hanzi:'我喜欢看书，看小狗！', pinyin:'Wǒ xǐhuan kànshū, kàn xiǎogǒu!', en:'I like reading, I look at a puppy!' },
+        { hanzi:'我喜欢听音乐，听呀听！', pinyin:'Wǒ xǐhuan tīng yīnyuè, tīng ya tīng!', en:'I like listening to music, listen, listen!' },
+        { hanzi:'我喜欢玩游戏，玩呀玩！', pinyin:'Wǒ xǐhuan wán yóuxì, wán ya wán!', en:'I like playing games, play and play!' }
       ]
     },
     {
@@ -2190,11 +2205,39 @@
     { id:'have-legs', group:'How many body parts?', emoji:'🦵', hanzi:'我有两条腿。', pinyin:'Wǒ yǒu liǎng tiáo tuǐ.', en:'I have two legs.', parts:['我','有','两条','腿','。'] },
     { id:'have-feet', group:'How many body parts?', emoji:'🦶', hanzi:'我有两只脚。', pinyin:'Wǒ yǒu liǎng zhī jiǎo.', en:'I have two feet.', parts:['我','有','两只','脚','。'] },
     { id:'drink-q',   group:'Who likes what to drink?', emoji:'🥤', hanzi:'你爱喝什么？', pinyin:'Nǐ ài hē shénme?', en:'What do you like to drink?', parts:['你','爱','喝','什么','？'] },
+    { id:'drink-dad-q', group:'Who likes what to drink?', emoji:'👨', hanzi:'你爸爸爱喝什么？', pinyin:'Nǐ bàba ài hē shénme?', en:'What does your dad like to drink?', parts:['你','爸爸','爱','喝','什么','？'] },
+    { id:'drink-mom-q', group:'Who likes what to drink?', emoji:'👩', hanzi:'你妈妈爱喝什么？', pinyin:'Nǐ māma ài hē shénme?', en:'What does your mom like to drink?', parts:['你','妈妈','爱','喝','什么','？'] },
     { id:'gp-water',  group:'Who likes what to drink?', emoji:'💧', hanzi:'爷爷、奶奶爱喝水。', pinyin:'Yéye, nǎinai ài hē shuǐ.', en:'Grandpa and Grandma like drinking water.', parts:['爷爷','、','奶奶','爱','喝','水','。'] },
     { id:'dad-juice', group:'Who likes what to drink?', emoji:'🧃', hanzi:'爸爸爱喝果汁。', pinyin:'Bàba ài hē guǒzhī.', en:'Dad likes drinking juice.', parts:['爸爸','爱','喝','果汁','。'] },
     { id:'mom-shake', group:'Who likes what to drink?', emoji:'🥤', hanzi:'妈妈爱喝奶昔。', pinyin:'Māma ài hē nǎixī.', en:'Mom likes drinking milkshakes.', parts:['妈妈','爱','喝','奶昔','。'] },
     { id:'sis-yogurt', group:'Who likes what to drink?', emoji:'🥣', hanzi:'姐姐爱喝酸奶。', pinyin:'Jiějie ài hē suānnǎi.', en:'Older sister likes drinking yogurt.', parts:['姐姐','爱','喝','酸奶','。'] },
     { id:'bro-choc',  group:'Who likes what to drink?', emoji:'☕', hanzi:'哥哥爱喝热巧克力。', pinyin:'Gēge ài hē rèqiǎokèlì.', en:'Older brother likes drinking hot chocolate.', parts:['哥哥','爱','喝','热巧克力','。'] },
+    { id:'qa-loveeat', group:'Questions and answers', emoji:'😋', hanzi:'你爱吃什么？', pinyin:'Nǐ ài chī shénme?', en:'What do you love to eat?', parts:['你','爱','吃','什么','？'] },
+    { id:'qa-eat', group:'Questions and answers', emoji:'🍽️', hanzi:'你吃什么？', pinyin:'Nǐ chī shénme?', en:'What are you eating?', parts:['你','吃','什么','？'] },
+    { id:'qa-burger', group:'Questions and answers', emoji:'🍔', hanzi:'我吃汉堡。', pinyin:'Wǒ chī hànbǎo.', en:'I am eating a burger.', parts:['我','吃','汉堡','。'] },
+    { id:'qa-sandwich', group:'Questions and answers', emoji:'🥪', hanzi:'我吃三明治。', pinyin:'Wǒ chī sānmíngzhì.', en:'I am eating a sandwich.', parts:['我','吃','三明治','。'] },
+    { id:'qa-fries', group:'Questions and answers', emoji:'🍟', hanzi:'我吃薯条。', pinyin:'Wǒ chī shǔtiáo.', en:'I am eating fries.', parts:['我','吃','薯条','。'] },
+    { id:'qa-drink', group:'Questions and answers', emoji:'🥤', hanzi:'你喝什么？', pinyin:'Nǐ hē shénme?', en:'What are you drinking?', parts:['你','喝','什么','？'] },
+    { id:'qa-water', group:'Questions and answers', emoji:'💧', hanzi:'我喝水。', pinyin:'Wǒ hē shuǐ.', en:'I am drinking water.', parts:['我','喝','水','。'] },
+    { id:'qa-juice', group:'Questions and answers', emoji:'🧃', hanzi:'我喝果汁。', pinyin:'Wǒ hē guǒzhī.', en:'I am drinking juice.', parts:['我','喝','果汁','。'] },
+    { id:'qa-choc', group:'Questions and answers', emoji:'☕', hanzi:'我喝热巧克力。', pinyin:'Wǒ hē rèqiǎokèlì.', en:'I am drinking hot chocolate.', parts:['我','喝','热巧克力','。'] },
+    { id:'qa-potato', group:'Questions and answers', emoji:'🥔', hanzi:'我买土豆。', pinyin:'Wǒ mǎi tǔdòu.', en:'I am buying potatoes.', parts:['我','买','土豆','。'] },
+    { id:'qa-tomato', group:'Questions and answers', emoji:'🍅', hanzi:'我买西红柿。', pinyin:'Wǒ mǎi xīhóngshì.', en:'I am buying tomatoes.', parts:['我','买','西红柿','。'] },
+    { id:'qa-corn', group:'Questions and answers', emoji:'🌽', hanzi:'我买玉米。', pinyin:'Wǒ mǎi yùmǐ.', en:'I am buying corn.', parts:['我','买','玉米','。'] },
+    { id:'qa-color', group:'Questions and answers', emoji:'🌈', hanzi:'你喜欢什么颜色？', pinyin:'Nǐ xǐhuan shénme yánsè?', en:'What color do you like?', parts:['你','喜欢','什么','颜色','？'] },
+    { id:'qa-red', group:'Questions and answers', emoji:'❤️', hanzi:'我喜欢红色。', pinyin:'Wǒ xǐhuan hóngsè.', en:'I like red.', parts:['我','喜欢','红色','。'] },
+    { id:'qa-green', group:'Questions and answers', emoji:'💚', hanzi:'我喜欢绿色。', pinyin:'Wǒ xǐhuan lǜsè.', en:'I like green.', parts:['我','喜欢','绿色','。'] },
+    { id:'qa-yellow', group:'Questions and answers', emoji:'💛', hanzi:'我喜欢黄色。', pinyin:'Wǒ xǐhuan huángsè.', en:'I like yellow.', parts:['我','喜欢','黄色','。'] },
+    { id:'qa-what', group:'Questions and answers', emoji:'❓', hanzi:'这是什么？', pinyin:'Zhè shì shénme?', en:'What is this?', parts:['这','是','什么','？'] },
+    { id:'qa-head', group:'Questions and answers', emoji:'😀', hanzi:'这是头。', pinyin:'Zhè shì tóu.', en:'This is a head.', parts:['这','是','头','。'] },
+    { id:'qa-eyes', group:'Questions and answers', emoji:'👀', hanzi:'这是眼睛。', pinyin:'Zhè shì yǎnjing.', en:'These are eyes.', parts:['这','是','眼睛','。'] },
+    { id:'qa-ears', group:'Questions and answers', emoji:'👂', hanzi:'这是耳朵。', pinyin:'Zhè shì ěrduo.', en:'These are ears.', parts:['这','是','耳朵','。'] },
+    { id:'veg-broccoli', group:'Colorful vegetables', emoji:'🥦', hanzi:'绿色的西兰花', pinyin:'lǜsè de xīlánhuā', en:'Green broccoli', parts:['绿色','的','西兰花'] },
+    { id:'veg-cabbage', group:'Colorful vegetables', emoji:'🥬', hanzi:'绿色的大白菜', pinyin:'lǜsè de dàbáicài', en:'Green Chinese cabbage', parts:['绿色','的','大白菜'] },
+    { id:'veg-carrot', group:'Colorful vegetables', emoji:'🥕', hanzi:'橙色的胡萝卜', pinyin:'chéngsè de húluóbo', en:'An orange carrot', parts:['橙色','的','胡萝卜'] },
+    { id:'veg-eggplant', group:'Colorful vegetables', emoji:'🍆', hanzi:'紫色的茄子', pinyin:'zǐsè de qiézi', en:'A purple eggplant', parts:['紫色','的','茄子'] },
+    { id:'veg-corn', group:'Colorful vegetables', emoji:'🌽', hanzi:'黄色的玉米', pinyin:'huángsè de yùmǐ', en:'Yellow corn', parts:['黄色','的','玉米'] },
+    { id:'veg-tomato', group:'Colorful vegetables', emoji:'🍅', hanzi:'红色的西红柿', pinyin:'hóngsè de xīhóngshì', en:'A red tomato', parts:['红色','的','西红柿'] },
     { id:'pet-q',     group:'My pets', emoji:'🏠', hanzi:'你的家里有什么？', pinyin:'Nǐ de jiālǐ yǒu shénme?', en:'What do you have at your home?', parts:['你','的家里','有','什么','？'] },
     { id:'pet-have',  group:'My pets', emoji:'🐱', hanzi:'我有一只猫。', pinyin:'Wǒ yǒu yì zhī māo.', en:'I have a cat.', parts:['我','有','一只','猫','。'] },
     { id:'pet-eat-q', group:'My pets', emoji:'🍽️', hanzi:'猫爱吃什么？', pinyin:'Māo ài chī shénme?', en:'What does the cat like to eat?', parts:['猫','爱','吃','什么','？'] },
@@ -2207,6 +2250,7 @@
     { id:'home-cat',  group:'Whose home is this?', emoji:'🐱', hanzi:'这是小猫的家。', pinyin:'Zhè shì xiǎomāo de jiā.', en:'This is the kitten’s home.', parts:['这','是','小猫','的','家','。'] },
     { id:'home-dog',  group:'Whose home is this?', emoji:'🐶', hanzi:'这是小狗的家。', pinyin:'Zhè shì xiǎogǒu de jiā.', en:'This is the puppy’s home.', parts:['这','是','小狗','的','家','。'] },
     { id:'home-bird', group:'Whose home is this?', emoji:'🐦', hanzi:'这是小鸟的家。', pinyin:'Zhè shì xiǎoniǎo de jiā.', en:'This is the little bird’s home.', parts:['这','是','小鸟','的','家','。'] },
+    { id:'home-rabbit', group:'Whose home is this?', emoji:'🐰', hanzi:'这是兔子的家。', pinyin:'Zhè shì tùzi de jiā.', en:'This is the rabbit’s home.', parts:['这','是','兔子','的','家','。'] },
     { id:'home-teacher', group:'Whose home is this?', emoji:'🧑‍🏫', hanzi:'这是老师的家。', pinyin:'Zhè shì lǎoshī de jiā.', en:'This is the teacher’s home.', parts:['这','是','老师','的','家','。'] },
     { id:'can-swim', group:'Can you do it?', emoji:'🏊', hanzi:'你会游泳吗？', pinyin:'Nǐ huì yóuyǒng ma?', en:'Can you swim?', parts:['你','会','游泳','吗','？'] },
     { id:'can-gym',  group:'Can you do it?', emoji:'🤸', hanzi:'你会做体操吗？', pinyin:'Nǐ huì zuò tǐcāo ma?', en:'Can you do gymnastics?', parts:['你','会','做','体操','吗','？'] },
@@ -2224,6 +2268,7 @@
     { id:'sd-ready', group:'From the story “Sports Day”', emoji:'🏁', hanzi:'预备！', pinyin:'Yùbèi!', en:'Ready!', parts:['预备','！'] },
     { id:'sd-stop',  group:'From the story “Sports Day”', emoji:'🛑', hanzi:'停！', pinyin:'Tíng!', en:'Stop!', parts:['停','！'] },
     { id:'hob-q',    group:'Hobbies', emoji:'🎨', hanzi:'你喜欢做什么？', pinyin:'Nǐ xǐhuan zuò shénme?', en:'What do you like to do?', parts:['你','喜欢','做','什么','？'] },
+    { id:'hob-q2', group:'Hobbies', emoji:'💖', hanzi:'你有什么爱好？', pinyin:'Nǐ yǒu shénme àihào?', en:'What hobbies do you have?', parts:['你','有','什么','爱好','？'] },
     { id:'doing-bro', group:'What are they doing?', emoji:'👦', hanzi:'哥哥在做什么？', pinyin:'Gēge zài zuò shénme?', en:'What is older brother doing?', parts:['哥哥','在','做','什么','？'] },
     { id:'doing-sis', group:'What are they doing?', emoji:'👧', hanzi:'姐姐在做什么？', pinyin:'Jiějie zài zuò shénme?', en:'What is older sister doing?', parts:['姐姐','在','做','什么','？'] },
     { id:'doing-lbro',group:'What are they doing?', emoji:'🧒', hanzi:'弟弟在做什么？', pinyin:'Dìdi zài zuò shénme?', en:'What is younger brother doing?', parts:['弟弟','在','做','什么','？'] },
@@ -2244,7 +2289,7 @@
   }
   function foodSentences(){
     var out = [];
-    var groupLabel = { drinks:'I like to drink · ', body:'I have · ', pets:'At my home · ', sports:'I like · ', actions:'I can · ' };
+    var groupLabel = { drinks:'I like to drink · ', body:'I have · ', pets:'At my home · ', sports:'I like · ', actions:'I can · ', hobbies:'I like · ' };
     ['fruits','vegetables','food','drinks','body','pets','sports','actions','hobbies'].forEach(function(sid){
       var s = findSubject(sid); if (!s) return;
       s.words.forEach(function(w){
